@@ -27,7 +27,7 @@ export function getSnapshot(
   rangeFrom?: Timestamp,
   rangeTo?: Timestamp,
 ): Observable<Acc<Data>> {
-  console.log(`getSnapshot resolution=${resolution}ms`);
+  console.log(`getSnapshot resolution=${resolution}ms from=${rangeFrom ?? 'undefined'} to=${rangeTo ?? 'undefined'}`);
   const now = ts(Date.now());
   const end = rangeTo ?? now;
   const start = rangeFrom ?? ts(now - DEFAULT_RANGE);
